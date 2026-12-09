@@ -41,6 +41,7 @@ from .utils import (
     get_fspath,
     get_cloudpath,
     a_copy_all,
+    sync_log,
 )
 from .versions import version_str
 
@@ -321,6 +322,8 @@ class ReportManager:
         else:
             ulogger.info(f"Building report ({npages} pages) ...")
 
+        sync_log(ulogger)
+
         chars_to_error = "(!)"
         errors_to_ignore = {
             # "(!) Unresolved dependencies":
@@ -357,6 +360,7 @@ class ReportManager:
                     await flog.write(ansi_escape.sub("", line))
                     if " → " in logline and logline.startswith("src/pages/"):
                         ulogger.info(f"- {logline.split(' → ')[0]}")
+                        sync_log(ulogger, min_interval=3.0)
 
                     if logline.startswith(chars_to_error):  # pragma: no cover
                         for e2i in errors_to_ignore:

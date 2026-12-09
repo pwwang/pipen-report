@@ -1,9 +1,11 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 import struct
+import time
 from hashlib import md5
 from functools import wraps
 from inspect import isawaitable
@@ -465,3 +467,60 @@ async def get_imagesize(  # pragma: no cover
                 raise ValueError("Unsupported WebP file")
 
     return width, height
+
+
+def sync_log(logger: Any, min_interval: float = 0.0) -> int:
+    """Flush a log record through to the storage behind its file handlers.
+
+    A log line reaches a handler's buffer at once, but on a mounted cloud
+    filesystem the file is only uploaded on ``fsync``. Call this after a
+    message that must be visible while a long hook is still running, for
+    example a report build:
+
+        ulogger.info("Building report ...")
+        sync_log(ulogger)
+
+    Args:
+        logger: A Logger, LoggerAdapter or UnifiedLogger instance
+        min_interval: Skip this call when the previous sync is more recent
+
+    Returns:
+        The number of file handlers synced
+    """
+    last = getattr(sync_log, "_last", 0.0)
+    if min_interval and time.time() - last < min_interval:
+        return 0
+
+    # Unwrap LoggerAdapter and UnifiedLogger down to the real Logger
+    target = logger
+    while hasattr(target, "logger"):
+        target = target.logger
+
+    seen: set[int] = set()
+    synced = 0
+    while isinstance(target, logging.Logger):
+        for handler in target.handlers:
+            if id(handler) in seen:
+                continue
+            seen.add(id(handler))
+            try:
+                if isinstance(handler, logging.FileHandler):
+                    stream = getattr(handler, "stream", None)
+                    if stream is None:  # handler opened with delay=True
+                        continue
+                    stream.flush()
+                    os.fsync(stream.fileno())
+                    synced += 1
+                else:
+                    handler.flush()
+            except Exception:  # closed stream, missing fileno, ...
+                continue
+        if not target.propagate:
+            break
+        target = target.parent
+
+    if synced:
+        # sync_log._last = time.time()
+        setattr(sync_log, "_last", time.time())
+
+    return synced
