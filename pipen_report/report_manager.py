@@ -23,6 +23,9 @@ from typing import (
 )
 
 from liquid import Liquid
+# Patch copier before it gets imported: importing copier is expensive (~190ms)
+# and importing pipen_report should not pay for it unless reports are rendered.
+from . import _patch_copier  # noqa: F401
 from copier import run_copy
 from panpath import CloudPath, PanPath
 from xqute.path import SpecCloudPath, MountedPath

@@ -1,5 +1,9 @@
 # Change Log
 
+## Unreleased
+
+- perf: defer importing `copier` until reports are rendered (the copier patch is now applied when `pipen_report.report_manager` is imported) and resolve the pipen version via `importlib.metadata`; `import pipen_report` no longer pays ~215ms for `copier`/`pipen` imports
+
 ## 1.3.1
 
 - style: fix typing issues
