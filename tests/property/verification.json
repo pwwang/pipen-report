@@ -1,0 +1,283 @@
+{
+ "repo": "pipen-report",
+ "suite": {
+  "rc": 0,
+  "wall_s": 3.32,
+  "tail": "..............................                                           [100%]\n============================= slowest 5 durations ==============================\n0.29s call     tests/property/test_filters_property.py::test_datatable_unnamed_integer_columns_and_id\n0.22s call     tests/property/test_report_manager_property.py::test_init_pipeline_data_rewrites_only_on_change\n0.22s call     tests/property/test_report_manager_property.py::test_render_page_writes_toc_json_for_every_page\n0.17s call     tests/property/test_report_manager_property.py::test_npm_build_home_page_cache_checks_dest\n0.17s call     tests/property/test_preprocess_property.py::test_cache_fun_validator_and_cached_assets\n30 passed in 3.01s",
+  "stderr": ""
+ },
+ "collect_missing": [],
+ "prefix_results": [
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_datatable_unnamed_integer_columns_and_id",
+   "pre_fix_commit": "3398f9b109f895e1ef1e941587ca80d7d2773f4b",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_filters_property.py:14: in <module>\n    from pipen_report.filters import (\npipen_report/filters.py:18: in <module>\n    from yunpath import AnyPath\nE   ModuleNotFoundError: No module named 'yunpath'\n=========================== short test summary info ============================\nERROR tests/property/test_filters_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.27s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_datatable_nrows_ncols_bounds",
+   "pre_fix_commit": "d463a81648100fe6e1b86ca69aa20756b172af82",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_filters_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.13s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_datatable_column_names_are_word_sanitized",
+   "pre_fix_commit": "7336af10ae66635262e7d80fac875399770466c9",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_filters_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.13s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_datatable_reset_index_rows",
+   "pre_fix_commit": "ad89ea45076b4dcdb631ef9b490738c6045c3ae8",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.8,
+   "tail": "           ^^^^^^^^^^^^^^^\nE   KeyError: 'ROWNAMES'\nE   Failing test case: test_datatable_reset_index_rows(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-478/test_datatable_reset_index_row0'),\nE       labels=['a'],  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_filters_property.py::test_datatable_reset_index_rows\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.49s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_render_job_escapes_headings",
+   "pre_fix_commit": "763f66f76828bb8cc0d1e273231c1d13810f10df",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_filters_property.py:14: in <module>\n    from pipen_report.filters import (\npipen_report/filters.py:18: in <module>\n    from yunpath import AnyPath\nE   ModuleNotFoundError: No module named 'yunpath'\n=========================== short test summary info ============================\nERROR tests/property/test_filters_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.28s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_render_job_uses_outdir_spec_for_relative_report",
+   "pre_fix_commit": "31ae6770af006dd51b0dbc3d509b7fac80c7e980",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.1,
+   "tail": "ctory: '/tmp/pytest-of-pwwang/pytest-479/test_render_job_uses_outdir_sp0/local/report.json'\nE   Failing test case: test_render_job_uses_outdir_spec_for_relative_report(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-479/test_render_job_uses_outdir_sp0'),\nE       rel='a',  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_filters_property.py::test_render_job_uses_outdir_spec_for_relative_report\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.93s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_render_table_src_is_string",
+   "pre_fix_commit": "e680b41ec50471b29dcb28989c4ae3bb4544d027",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_filters_property.py:14: in <module>\n    from pipen_report.filters import (\npipen_report/filters.py:18: in <module>\n    from yunpath import AnyPath\nE   ModuleNotFoundError: No module named 'yunpath'\n=========================== short test summary info ============================\nERROR tests/property/test_filters_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.13s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_filters_property.py::test_render_table_preserves_explicit_src_attr",
+   "pre_fix_commit": "e5c78d73359249f1ac079071748ee703f4fec72f",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.8,
+   "tail": "custom-{rel}\"' in out\nE   assert 'src=\"custom-a\"' in '<DataTable data={ [{\"a\": 1, \"b\": 2, \"id\": 0}] } />'\nE   Failing test case: test_render_table_preserves_explicit_src_attr(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-480/test_render_table_preserves_ex0'),\nE       rel='a',  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_filters_property.py::test_render_table_preserves_explicit_src_attr\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.46s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_cache_fun_validator_and_cached_assets",
+   "pre_fix_commit": "d20f86b18633b7b0f2b58bcde9f31047e9a0e409",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:22: in <module>\n    from pipen_report.preprocess import (\nE   ImportError: cannot import name '_cached_assets_present' from 'pipen_report.preprocess' (/home/pwwang/github/.opt-run/property/prefix/pipen-report-d20f86b186/pipen_report/preprocess.py)\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.29s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_a_copy_all_resolves_missing_cached_source",
+   "pre_fix_commit": "3413cf07065eee1983a3b17ca946345f47252c31",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.4,
+   "tail": "       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:22: in <module>\n    from pipen_report.preprocess import (\nE   ImportError: cannot import name '_cached_assets_present' from 'pipen_report.preprocess' (/home/pwwang/github/.opt-run/property/prefix/pipen-report-3413cf0706/pipen_report/preprocess.py)\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.27s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_path_to_url_silent",
+   "pre_fix_commit": "5f4a83f8d6e45ab8a2b1bac01df0cc83bc571e44",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:15: in <module>\n    import pipen_report.utils as report_utils\npipen_report/utils.py:11: in <module>\n    from cloudpathlib.exceptions import OverwriteNewerCloudError\nE   ModuleNotFoundError: No module named 'cloudpathlib'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.27s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_path_to_url_urls_unchanged",
+   "pre_fix_commit": "bba2c25322e7991e3de704bc30d5aa9c3eb303a3",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:15: in <module>\n    import pipen_report.utils as report_utils\npipen_report/utils.py:10: in <module>\n    from cloudpathlib.exceptions import OverwriteNewerCloudError\nE   ModuleNotFoundError: No module named 'cloudpathlib'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.28s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_path_to_url_returns_content_path_and_copies",
+   "pre_fix_commit": "67ec2b1467c3ef07c397706b47fa404109208b9c",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:15: in <module>\n    import pipen_report.utils as report_utils\npipen_report/utils.py:11: in <module>\n    from cloudpathlib.exceptions import OverwriteNewerCloudError\nE   ModuleNotFoundError: No module named 'cloudpathlib'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.27s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_path_to_url_mounted_preserves_proc_name",
+   "pre_fix_commit": "fe306fc870f7ac18b8e4a50996fb7efb9b8ac886",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:22: in <module>\n    from pipen_report.preprocess import (\nE   ImportError: cannot import name '_cached_assets_present' from 'pipen_report.preprocess' (/home/pwwang/github/.opt-run/property/prefix/pipen-report-fe306fc870/pipen_report/preprocess.py)\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.29s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_preprocess_preserves_non_relpath_attributes",
+   "pre_fix_commit": "9892793d4b4647339dd8710065615dcaad67cf8a",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.14s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_preprocess_empty_attr_value",
+   "pre_fix_commit": "1c2c46ba67c73c007a07a57c849b15973b43d540",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.14s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_preprocess_heading_anchors_and_paging",
+   "pre_fix_commit": "a9f9fedee5d9ab823933bce582b2f5f4f999e147",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.14s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_preprocess_no_h1_preprocesses_and_preserves_text",
+   "pre_fix_commit": "f6d95f603e69b49bd72375a798e4d746acabdc34",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.14s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_preprocess_property.py::test_image_components_missing_and_valid_dimensions",
+   "pre_fix_commit": "6fe3e51bce3cfbc59d37977d4582c0034f8f738f",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "vel:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_preprocess_property.py:16: in <module>\n    from pipen_report.utils import (\nE   ImportError: cannot import name 'a_copy_all' from 'pipen_report.utils' (/home/pwwang/github/.opt-run/property/prefix/pipen-report-6fe3e51bce/pipen_report/utils.py)\n=========================== short test summary info ============================\nERROR tests/property/test_preprocess_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.13s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_rendering_data_sorts_jobs_by_index",
+   "pre_fix_commit": "ae9c079813b6f20d9a979a4bb1d174485935106c",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.7,
+   "tail": "= ReportManager(\nE   TypeError: ReportManager.__init__() got an unexpected keyword argument 'page_chat'\nE   Failing test case: test_rendering_data_sorts_jobs_by_index(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-481/test_rendering_data_sorts_jobs0'),\nE       indices=[0, 1],  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_rendering_data_sorts_jobs_by_index\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.46s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_rendering_data_uses_spec_paths",
+   "pre_fix_commit": "1f7f892424326bd62f3acdbd6b5967dfeab5bf7c",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "    from pipen_report import cli as cli_mod\npipen_report/cli.py:17: in <module>\n    from .utils import get_config\npipen_report/utils.py:10: in <module>\n    from cloudpathlib.exceptions import OverwriteNewerCloudError\nE   ModuleNotFoundError: No module named 'cloudpathlib'\n=========================== short test summary info ============================\nERROR tests/property/test_report_manager_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.30s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_init_pipeline_data_orders_entries_and_groups",
+   "pre_fix_commit": "4828525dbefb2b355f1c29deb39e834786b4890c",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.0,
+   "tail": "est_init_pipeline_data_orders_entries_and_groups(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-482/test_init_pipeline_data_orders0'),\nE       monkeypatch=<_pytest.monkeypatch.MonkeyPatch object at 0x741e4685cd40>,\nE       items=[(0, None, False), (0, None, False)],  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_init_pipeline_data_orders_entries_and_groups\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.74s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_init_pipeline_data_rewrites_only_on_change",
+   "pre_fix_commit": "9e479e8a369e6c68b8446c823610df3fe78bcfc2",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.0,
+   "tail": "=PosixPath('/tmp/pytest-of-pwwang/pytest-483/test_init_pipeline_data_rewrit0'),\nE       monkeypatch=<_pytest.monkeypatch.MonkeyPatch object at 0x70a604c148c0>,\nE       order1=0,  # or any other generated value\nE       order2=0,  # or any other generated value\nE       group=None,  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_init_pipeline_data_rewrites_only_on_change\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.72s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_npm_build_no_collapse_procs",
+   "pre_fix_commit": "a329ca14b8cf3e3c3e883e2ecf95875f6d2232e8",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.7,
+   "tail": "led when commented parts were varied together.\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-484/test_npm_build_no_collapse_pro0'),\nE       monkeypatch=<_pytest.monkeypatch.MonkeyPatch object at 0x7538409e9a90>,\nE       group='a',  # or any other generated value\nE       mode='true',  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_npm_build_no_collapse_procs\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.44s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_npm_build_error_handling",
+   "pre_fix_commit": "4d072c0fd42a3fa70fcb81418496cddca6784f51",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 3.8,
+   "tail": "E   SystemExit: 1\nE   Failing test case: test_npm_build_error_handling(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-485/test_npm_build_error_handling0'),\nE       monkeypatch=<_pytest.monkeypatch.MonkeyPatch object at 0x7fb25ef27590>,\nE       suffix='',  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_npm_build_error_handling\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 3.57s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_npm_build_home_page_cache_checks_dest",
+   "pre_fix_commit": "1c7985cc58e9ccf15b5eb91e57be3ef80c4eb951",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.9,
+   "tail": "nt 'cachedir_for_cloud'\nE   Failing test case: test_npm_build_home_page_cache_checks_dest(\nE       tmp_path=PosixPath('/tmp/pytest-of-pwwang/pytest-486/test_npm_build_home_page_cache0'),\nE       monkeypatch=<_pytest.monkeypatch.MonkeyPatch object at 0x74dbbff19c70>,\nE       offset=1,  # or any other generated value\nE   )\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_npm_build_home_page_cache_checks_dest\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.60s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_setup_dirs_extlibs_and_symlinks",
+   "pre_fix_commit": "dc8a61a2bc5bd66574dba8c45dee5b5b62a6faff",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.5,
+   "tail": "up_dirs_extlibs_and_sy0/missing/work/.report-workdir/public'))\nE    +  and   PosixPath('/tmp/pytest-of-pwwang/pytest-487/test_setup_dirs_extlibs_and_sy0/missing/real/out/REPORTS') = resolve()\nE    +    where resolve = PosixPath('/tmp/pytest-of-pwwang/pytest-487/test_setup_dirs_extlibs_and_sy0/missing/link/out/REPORTS').resolve\n=========================== short test summary info ============================\nFAILED tests/property/test_report_manager_property.py::test_setup_dirs_extlibs_and_symlinks\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.31s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_render_page_writes_toc_json_for_every_page",
+   "pre_fix_commit": "2147865c073d11bbb4022e5070ea9f2e56865619",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../wt/pipen-report/tests/property/test_report_manager_property.py:16: in <module>\n    from pipen_report import cli as cli_mod\npipen_report/cli.py:10: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_report_manager_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.13s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_plugin_force_export_sets_export_only_when_wanted",
+   "pre_fix_commit": "75c3b3a76bafdafda8525af6a9ca11d517fcad86",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "    from .reporter import PipenReport\npipen_report/reporter.py:8: in <module>\n    from .manager import ReportManager\npipen_report/manager.py:11: in <module>\n    import cmdy\nE   ModuleNotFoundError: No module named 'cmdy'\n=========================== short test summary info ============================\nERROR tests/property/test_report_manager_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.14s",
+   "attempts": 1
+  },
+  {
+   "nodeid": "tests/property/test_report_manager_property.py::test_cli_update_copies_manifest_files",
+   "pre_fix_commit": "e7ca05bf877cd9c7ae10bcfb9fb533ab0c5f84bf",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.5,
+   "tail": "    from pipen_report import cli as cli_mod\npipen_report/cli.py:17: in <module>\n    from .utils import get_config\npipen_report/utils.py:10: in <module>\n    from cloudpathlib.exceptions import OverwriteNewerCloudError\nE   ModuleNotFoundError: No module named 'cloudpathlib'\n=========================== short test summary info ============================\nERROR tests/property/test_report_manager_property.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.29s",
+   "attempts": 1
+  }
+ ],
+ "errors": []
+}
