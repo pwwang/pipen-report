@@ -33,6 +33,7 @@ cli-report = "pipen_report.cli:PipenCliReport"
 
 [dependency-groups]
 dev = [
+    "hypothesis>=6,<7",
     "pytest>=8,<9.2",
     "pytest-cov>=6",
     "pytest-xdist>=3",
