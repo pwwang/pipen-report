@@ -8,7 +8,7 @@ except PackageNotFoundError:  # pragma: no cover
     from pipen import __version__ as pipen_version
 
 # pipen-report version
-__version__ = "1.3.5"
+__version__ = "1.3.6"
 
 version_str = f"""
     <a href="https://github.com/pwwang/pipen" target="_blank">

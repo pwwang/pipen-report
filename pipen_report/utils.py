@@ -146,7 +146,9 @@ def cache_fun(
             )
             str_utils = _stringify(Path(__file__).read_text())
             sig = md5(
-                f"{str_args}\n{str_kwargs}\n{str_preprocess}\n{str_utils}".encode("utf-8")
+                f"{str_args}\n{str_kwargs}\n{str_preprocess}\n{str_utils}".encode(
+                    "utf-8"
+                )
             ).hexdigest()
             sigfile = os.path.join(
                 gettempdir(),

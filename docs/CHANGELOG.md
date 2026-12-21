@@ -1,8 +1,10 @@
 # Change Log
 
-## Unreleased
+## 1.3.6
 
-- perf: defer importing `copier` until reports are rendered (the copier patch is now applied when `pipen_report.report_manager` is imported) and resolve the pipen version via `importlib.metadata`; `import pipen_report` no longer pays ~215ms for `copier`/`pipen` imports
+- test: add property tests for historical bug fixes (#8)
+- test: implicit invariants audit: proofs, argued-only invariants and minimized counterexamples (#7)
+- perf: defer copier/pipen imports; import pipen_report ~200x faster (#6)
 
 ## 1.3.1
 
