@@ -1,5 +1,9 @@
 # Change Log
 
+## 1.3.7
+
+- fix: improve TOC page switcher layout for better visibility and wrapping
+
 ## 1.3.6
 
 - test: add property tests for historical bug fixes (#8)
