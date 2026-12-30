@@ -272,13 +272,17 @@
     /* page switcher */
     .toc-pages {
         display: flex;
-        gap: 2px;
+        /* many pages: wrap onto more rows instead of running past the sidebar edge,
+           where .bx--side-nav { overflow: hidden } clips the later page numbers */
+        flex-wrap: wrap;
+        gap: 4px 2px; /* 4px between rows, 2px between numbers */
         align-items: center;
         padding: 8px 12px 4px 32px;
         border-bottom: 1px solid #e0e0e0;
         margin-bottom: 4px;
     }
     .toc-page-num {
+        flex: 0 0 auto; /* own width, so the numbers keep their size and wrap instead of squeezing */
         min-width: 1.5rem;
         height: 1.5rem;
         padding: 0 6px;
