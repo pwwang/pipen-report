@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Invariants - pipen-report</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="//use.fontawesome.com/releases/v5.8.1/css/all.css" rel="stylesheet" />
+        <link href="//use.fontawesome.com/releases/v5.8.1/css/v4-shims.css" rel="stylesheet" />
+        <link href="../css/mkapi-common.css" rel="stylesheet" />
+        <link href="../style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Invariants";
+        var mkdocs_page_input_path = "invariants.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.configure({ ignoreUnescapedHTML: true }); hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="..">
+          <img src="../logo.png" class="logo" alt="Logo"/>
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="nav-scrollable-wrapper">
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../configurations/">Configurations</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cli/">CLI tools</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../folder-structure/">Folder structure</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../rendering/">Template rendering</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../writing/">Writing report templates</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../filters/">Filters for rendering</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">API</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="#">pipen_report</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report/">pipen_report</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.preprocess/">pipen_report.preprocess</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.utils/">pipen_report.utils</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.report_plugin/">pipen_report.report_plugin</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.versions/">pipen_report.versions</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.report_manager/">pipen_report.report_manager</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.filters/">pipen_report.filters</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../api/pipen_report.cli/">pipen_report.cli</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../CHANGELOG/">Change Log</a>
+                </li>
+              </ul>
+      </div>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">pipen-report</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Invariants</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/pwwang/pipen-report/edit/master/docs/invariants.md">Edit on pwwang/pipen-report</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h2 id="implicit-invariants-pipen-report">Implicit invariants — <code>pipen-report</code></h2>
+<p>Scope: <code>pipen-report</code> preprocessing and disk cache (<code>cache_fun</code>). The cache key is directly relevant to the optimization task.</p>
+<p>Status legend: <strong>proven</strong> = step-by-step argument from cited lines (plus tests where noted); <strong>argued-only</strong> = argued from cited lines and/or a bounded hypothesis search, not a proof; <strong>counterexample found</strong> = minimized failing case saved as an <code>xfail</code> test in <code>tests/test_invariants.py</code>; <strong>unverified</strong> = not established.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Invariant</th>
+<th>Location</th>
+<th>Status</th>
+<th>Opt-relevant</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>INV-1</td>
+<td><code>cache_fun</code>'s key uniquely identifies semantically distinct calls: <code>_stringify</code> must distinguish distinct objects</td>
+<td><code>pipen_report/utils.py:94-106, 134-178</code></td>
+<td>counterexample found</td>
+<td>YES — cache-key completeness; <code>cache_fun</code> hashes <code>_stringify(args)</code> + <code>_stringify(kwargs)</code></td>
+<td>Argument: <code>_stringify</code> falls back to <code>repr(obj)</code> (106); two distinct objects/classes (or large DataFrames whose repr is identical in different ways/context) can share a repr, so the md5 key at 142-150 collides. Minimized <code>xfail</code> test <code>test_stringify_distinguishes_distinct_objects</code>.</td>
+</tr>
+<tr>
+<td>INV-2</td>
+<td><code>cache_fun</code> cache key covers the wrapped function's own implementation/version, not only call args and two helper modules</td>
+<td><code>pipen_report/utils.py:142-150</code></td>
+<td>argued-only</td>
+<td>YES — high-risk caching invariant: key hashes <code>preprocess.py</code> and <code>utils.py</code> sources but not the decorated function source, filters.py, plugin options, or package version</td>
+<td>Argument: sig = md5(f'{str_args}\n{str_kwargs}\n{str_preprocess}\n{str_utils}') (148-150); only <code>preprocess.py</code> (145) and <code>utils.py</code> (147) are read. Changing a <code>@cache_fun</code>-decorated function body (e.g. in report_manager.py) does not invalidate entries; entries are in the system temp dir and survive upgrades. Flagged for the optimization/caching review; not reproduced because callers are async report code paths.</td>
+</tr>
+<tr>
+<td>INV-3</td>
+<td><code>get_cloudpath</code> is the inverse of <code>get_fspath</code> for cloud paths under <code>cachedir</code></td>
+<td><code>pipen_report/utils.py:109-131</code></td>
+<td>proven</td>
+<td>No</td>
+<td>Argument: <code>get_fspath</code> joins <code>[cachedir, parts[0].replace(':',''), *parts[1:]]</code> (111-117); <code>get_cloudpath</code> requires the cachedir prefix, strips it and replaces the first <code>/</code> with <code>://</code> (125-131), restoring <code>scheme://bucket/...</code>. Passing hypothesis test <code>test_get_cloudpath_roundtrip</code> (100 examples).</td>
+</tr>
+<tr>
+<td>INV-4</td>
+<td><code>cache_fun</code> is safe under concurrent calls for the same key</td>
+<td><code>pipen_report/utils.py:151-174</code></td>
+<td>argued-only</td>
+<td>YES — no locking/atomic write; concurrent workers can read a partially written JSON or race <code>os.remove</code></td>
+<td>Argument: <code>os.path.exists</code> then <code>open(sigfile,'w')</code> (156-174) without a temp-file+rename or lock; two processes with the same signature can interleave write/remove. Argued from code (concurrency not exercised); flagged for caching review.</td>
+</tr>
+<tr>
+<td>INV-5</td>
+<td><code>_path_to_url</code> copies an external resource to <code>data/&lt;stem&gt;.&lt;sha256[:8]&gt;&lt;suffix&gt;</code>, truncated to 8 hex chars (32 bits)</td>
+<td><code>pipen_report/preprocess.py:187-194</code></td>
+<td>argued-only</td>
+<td>YES — filename collision risk in cached report assets</td>
+<td>Argument: <code>suffix = hashlib.sha256(str(apath).encode()).hexdigest()[:8]</code> (188) then <code>url = f'data/{apath.stem}.{suffix}{apath.suffix}'</code> (189). 32-bit truncation can collide for large numbers of assets; no collision check before copy (191-192). Argued-only.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="details">Details</h3>
+<h4 id="inv-1">INV-1</h4>
+<ul>
+<li>Invariant: <code>cache_fun</code>'s key uniquely identifies semantically distinct calls: <code>_stringify</code> must distinguish distinct objects</li>
+<li>Location: <code>pipen_report/utils.py:94-106, 134-178</code></li>
+<li>Status: <strong>counterexample found</strong></li>
+<li>Optimization relevance: YES — cache-key completeness; <code>cache_fun</code> hashes <code>_stringify(args)</code> + <code>_stringify(kwargs)</code></li>
+<li>Evidence: Argument: <code>_stringify</code> falls back to <code>repr(obj)</code> (106); two distinct objects/classes (or large DataFrames whose repr is identical in different ways/context) can share a repr, so the md5 key at 142-150 collides. Minimized <code>xfail</code> test <code>test_stringify_distinguishes_distinct_objects</code>.</li>
+</ul>
+<h4 id="inv-2">INV-2</h4>
+<ul>
+<li>Invariant: <code>cache_fun</code> cache key covers the wrapped function's own implementation/version, not only call args and two helper modules</li>
+<li>Location: <code>pipen_report/utils.py:142-150</code></li>
+<li>Status: <strong>argued-only</strong></li>
+<li>Optimization relevance: YES — high-risk caching invariant: key hashes <code>preprocess.py</code> and <code>utils.py</code> sources but not the decorated function source, filters.py, plugin options, or package version</li>
+<li>Evidence: Argument: sig = md5(f'{str_args}\n{str_kwargs}\n{str_preprocess}\n{str_utils}') (148-150); only <code>preprocess.py</code> (145) and <code>utils.py</code> (147) are read. Changing a <code>@cache_fun</code>-decorated function body (e.g. in report_manager.py) does not invalidate entries; entries are in the system temp dir and survive upgrades. Flagged for the optimization/caching review; not reproduced because callers are async report code paths.</li>
+</ul>
+<h4 id="inv-3">INV-3</h4>
+<ul>
+<li>Invariant: <code>get_cloudpath</code> is the inverse of <code>get_fspath</code> for cloud paths under <code>cachedir</code></li>
+<li>Location: <code>pipen_report/utils.py:109-131</code></li>
+<li>Status: <strong>proven</strong></li>
+<li>Optimization relevance: No</li>
+<li>Evidence: Argument: <code>get_fspath</code> joins <code>[cachedir, parts[0].replace(':',''), *parts[1:]]</code> (111-117); <code>get_cloudpath</code> requires the cachedir prefix, strips it and replaces the first <code>/</code> with <code>://</code> (125-131), restoring <code>scheme://bucket/...</code>. Passing hypothesis test <code>test_get_cloudpath_roundtrip</code> (100 examples).</li>
+</ul>
+<h4 id="inv-4">INV-4</h4>
+<ul>
+<li>Invariant: <code>cache_fun</code> is safe under concurrent calls for the same key</li>
+<li>Location: <code>pipen_report/utils.py:151-174</code></li>
+<li>Status: <strong>argued-only</strong></li>
+<li>Optimization relevance: YES — no locking/atomic write; concurrent workers can read a partially written JSON or race <code>os.remove</code></li>
+<li>Evidence: Argument: <code>os.path.exists</code> then <code>open(sigfile,'w')</code> (156-174) without a temp-file+rename or lock; two processes with the same signature can interleave write/remove. Argued from code (concurrency not exercised); flagged for caching review.</li>
+</ul>
+<h4 id="inv-5">INV-5</h4>
+<ul>
+<li>Invariant: <code>_path_to_url</code> copies an external resource to <code>data/&lt;stem&gt;.&lt;sha256[:8]&gt;&lt;suffix&gt;</code>, truncated to 8 hex chars (32 bits)</li>
+<li>Location: <code>pipen_report/preprocess.py:187-194</code></li>
+<li>Status: <strong>argued-only</strong></li>
+<li>Optimization relevance: YES — filename collision risk in cached report assets</li>
+<li>Evidence: Argument: <code>suffix = hashlib.sha256(str(apath).encode()).hexdigest()[:8]</code> (188) then <code>url = f'data/{apath.stem}.{suffix}{apath.suffix}'</code> (189). 32-bit truncation can collide for large numbers of assets; no collision check before copy (191-192). Argued-only.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  <div class="footer-notes">
+    <a href="https://github.com/pwwang/pipen-report" title="Open repository in GitHub">Github Repo</a>
+    <div class="footer-sep"></div>Built with <a href="https://www.mkdocs.org/">MkDocs</a> using theme <a href="https://github.com/pwwang/mkdocs-rtd">mkdocs-rtd</a>.
+  </div>
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/version-select.js"></script>
+      <script src="../js/mkapi.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
